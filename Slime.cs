@@ -1,6 +1,6 @@
 namespace MiniRpg;
 
-class Slime : Personaje
+public class Slime : Personaje
 {
     public override void JugarTurno(Personaje objetivo, List<Personaje> aliados)
     {

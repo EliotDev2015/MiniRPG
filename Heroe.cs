@@ -1,6 +1,6 @@
 namespace MiniRpg;
 
-class Heroe : Personaje
+public class Heroe : Personaje
 {
     public int Pociones { get; set; } = 3;
     public bool Curarse()
